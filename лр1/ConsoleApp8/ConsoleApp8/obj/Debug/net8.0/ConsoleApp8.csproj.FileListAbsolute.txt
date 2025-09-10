@@ -1,0 +1,14 @@
+D:\ООП\лр1\ConsoleApp8\ConsoleApp8\bin\Debug\net8.0\ConsoleApp8.exe
+D:\ООП\лр1\ConsoleApp8\ConsoleApp8\bin\Debug\net8.0\ConsoleApp8.deps.json
+D:\ООП\лр1\ConsoleApp8\ConsoleApp8\bin\Debug\net8.0\ConsoleApp8.runtimeconfig.json
+D:\ООП\лр1\ConsoleApp8\ConsoleApp8\bin\Debug\net8.0\ConsoleApp8.dll
+D:\ООП\лр1\ConsoleApp8\ConsoleApp8\bin\Debug\net8.0\ConsoleApp8.pdb
+D:\ООП\лр1\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ConsoleApp8.GeneratedMSBuildEditorConfig.editorconfig
+D:\ООП\лр1\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ConsoleApp8.AssemblyInfoInputs.cache
+D:\ООП\лр1\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ConsoleApp8.AssemblyInfo.cs
+D:\ООП\лр1\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ConsoleApp8.csproj.CoreCompileInputs.cache
+D:\ООП\лр1\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ConsoleApp8.dll
+D:\ООП\лр1\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\refint\ConsoleApp8.dll
+D:\ООП\лр1\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ConsoleApp8.pdb
+D:\ООП\лр1\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ConsoleApp8.genruntimeconfig.cache
+D:\ООП\лр1\ConsoleApp8\ConsoleApp8\obj\Debug\net8.0\ref\ConsoleApp8.dll
